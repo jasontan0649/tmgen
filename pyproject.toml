@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tmgen"
+version = "0.1.0"
+description = "A Python library for generating synthetic traffic matrices for network research, SDN, and traffic engineering."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+authors = [
+    { name = "Tan Kai Yuan" }
+]
+
+keywords = [
+    "traffic-matrix",
+    "networking",
+    "sdn",
+    "traffic-engineering",
+    "network-simulation",
+    "research",
+    "routing"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Information Analysis"
+]
+
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "openpyxl>=3.1"
+]
+
+[project.urls]
+Homepage = "https://github.com/jasontan0649/tmgen"
+Issues = "https://github.com/jasontan0649/tmgen/issues"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["tmgen*"]
